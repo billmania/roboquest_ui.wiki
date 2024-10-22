@@ -13,6 +13,8 @@ Don't copy the ros_interfaces.js file from the src directory to the public/js di
 
 ## Separate the widgetInterface object from the public/js/widget_config.js module
 
+The definition of the widgetInterface object was removed from widget_config.js and placed in the new file widget_interface.js. widget_interface.js is included by index.htm now.
+
 ## Modify scripts/start.sh
 
 If either ros_interfaces.js or widget_interface.js doesn't exist in the PERSIST directory (/opt/persist_ui), copy the missing file(s) from the container.
