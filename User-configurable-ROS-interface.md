@@ -8,5 +8,13 @@ To edit the files, the user must use ssh to gain access to the robot's filesyste
 
 This implementation consists of several enhancements:
 ## Modify the Dockerfile
-## Modify scripts/start.sh
+
+Don't copy the ros_interfaces.js file from the src directory to the public/js directory and don't modify the copy. This is now done by start.sh
+
 ## Separate the widgetInterface object from the public/js/widget_config.js module
+
+## Modify scripts/start.sh
+
+If either ros_interfaces.js or widget_interface.js doesn't exist in the PERSIST directory, copy the missing file(s) from the container.
+
+If the files do exist in PERSIST, copy ros_interfaces.js to the src directory. Copy a modified version to the public/js directory. Copy widget_interface.js to public/js.
