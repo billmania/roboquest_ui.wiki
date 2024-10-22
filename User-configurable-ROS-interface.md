@@ -15,6 +15,6 @@ Don't copy the ros_interfaces.js file from the src directory to the public/js di
 
 ## Modify scripts/start.sh
 
-If either ros_interfaces.js or widget_interface.js doesn't exist in the PERSIST directory, copy the missing file(s) from the container.
+If either ros_interfaces.js or widget_interface.js doesn't exist in the PERSIST directory (/opt/persist_ui), copy the missing file(s) from the container.
 
-If the files do exist in PERSIST, copy ros_interfaces.js to the src directory. Copy a modified version to the public/js directory. Copy widget_interface.js to public/js.
+If the files do exist in the PERSIST directory, copy ros_interfaces.js to the src directory. Copy a modified version to the public/js directory. Copy widget_interface.js to public/js.
