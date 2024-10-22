@@ -5,3 +5,8 @@ The two files are:
 1. public/js/widget_interface.js
 
 To edit the files, the user must use ssh to gain access to the robot's filesystem and then use a local text editor to make changes. It's also possible to maintain copies of each file in some external filesystem, and then copy them to the robot.
+
+This implementation consists of several enhancements:
+## Modify the Dockerfile
+## Modify scripts/start.sh
+## Separate the widgetInterface object from the public/js/widget_config.js module
