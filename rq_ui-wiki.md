@@ -6,3 +6,4 @@ Documents from the rq_ui project
 # Theory of Operation
 
 # User guides
+[Adding a ROS node to Roboquest](https://github.com/billmania/roboquest_ui/wiki/Adding-a-ROS-node-to-Roboquest)
