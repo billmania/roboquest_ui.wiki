@@ -13,3 +13,11 @@ An example node is available at [example_publisher_node.py](https://github.com/b
 ### Write a ROS Humble launch file and place it on the robot
 
 An example launch file is available at [user_nodes.launch.py](https://github.com/billmania/roboquest_core/blob/76-support-user-ros-nodes/launch/user_nodes.launch.py). Place a copy of this file onto the robot's filesystem in /opt/persist/nodes. The name for this file on the robot must always be exactly "user_nodes.launch.py". Changing it in any way will cause it to be ignored.
+
+### Edit the file /opt/persist/ui/ros_interfaces.js
+
+The file ros_interfaces.js on the robot is how the Roboquest server is informed of the topics and services available, as well as the ROS interfaces used with those topics or services. The file describes several JSON objects containing that configuration information. The file is located on the robot's filesystem at /opt/persist/ui. The file name must be ros_interfaces.js and the file must be readable. It's possible, and recommended, to edit the file locally and then install it onto the robot.
+
+### Edit the file /opt/persist/ui/widget_interface.js
+
+The file widget_interface.js is similar. It contains a JSON object describing the relationship between UI widgets and the ROS topics and services. It must always be named widget_interface.js and must be readable.
