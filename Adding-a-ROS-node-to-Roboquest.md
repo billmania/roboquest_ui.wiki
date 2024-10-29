@@ -10,6 +10,13 @@ There are a few steps required in order to add a ROS node to the Roboquest appli
 
 An example node is available at [example_publisher_node.py](https://github.com/billmania/roboquest_core/blob/main/roboquest_core/example_publisher_node.py). Place a copy of this file onto the robot's filesystem in /opt/persist/nodes. The file must be marked executable.
 
+The steps for this are:
+1. ssh to the robot as the user roboquest
+1. cd to the /opt/persist directory
+1. sudo mkdir /opt/persist/nodes
+1. from your local copy of the repo, scp the node file to the robot's /opt/persist/nodes
+
+
 ### Write a ROS Humble launch file and place it on the robot
 
 An example launch file is available at [user_nodes.launch.py](https://github.com/billmania/roboquest_core/blob/main/launch/user_nodes.launch.py). Place a copy of this file onto the robot's filesystem in /opt/persist/nodes. The name for this file on the robot must always be exactly "user_nodes.launch.py". Changing it in any way will cause it to be ignored.
