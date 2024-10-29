@@ -15,7 +15,7 @@ The steps for this are:
 1. cd to the /opt/persist directory
 1. sudo mkdir /opt/persist/nodes
 1. from your local copy of the repo
-    1. scp example_publisher_node.py roboquest@<IP address>:/tmp/
+    1. scp example_publisher_node.py roboquest@IP-address:/tmp/
 1. on the robot
     1. sudo mv /tmp/example_publisher_node.py /opt/persist/nodes
     1. sudo chmod +x /opt/persist/nodes/example_publisher_node.py
