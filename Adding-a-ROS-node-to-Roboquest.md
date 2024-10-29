@@ -14,7 +14,8 @@ The steps for this are:
 1. ssh to the robot as the user roboquest
 1. cd to the /opt/persist directory
 1. sudo mkdir /opt/persist/nodes
-1. from your local copy of the repo, scp the node file to the robot's /opt/persist/nodes
+1. from your local copy of the repo
+    1. scp example_publisher_node.py roboquest@192.168.0.55:/tmp/
 
 
 ### Write a ROS Humble launch file and place it on the robot
