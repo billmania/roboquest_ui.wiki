@@ -35,4 +35,6 @@ The file widget_interface.js is similar. It contains a JSON object describing th
 
 ### After modification
 
-If either of the files in /opt/persist/ui are modified while the Roboquest application is running, the robot must be rebooted for the modifications to take effect.
+If either of the files in /opt/persist/ui are modified while the Roboquest application is running, the rq_ui container must be restarted.
+
+1. **docker container kill rq_ui**
