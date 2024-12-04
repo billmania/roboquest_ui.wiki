@@ -32,3 +32,7 @@ The file ros_interfaces.js on the robot is how the Roboquest server is informed 
 ### Edit the file /opt/persist/ui/widget_interface.js
 
 The file widget_interface.js is similar. It contains a JSON object describing the relationship between UI widgets and the ROS topics and services. It must always be named widget_interface.js and must be readable.
+
+### After modification
+
+If either of the files in /opt/persist/ui are modified while the Roboquest application is running, the robot must be rebooted for the modifications to take effect.
