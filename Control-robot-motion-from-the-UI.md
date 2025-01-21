@@ -8,9 +8,13 @@ The robot is moved using its drive motors and the connected tracks. The motion i
 
 Before making the following configuration changes, confirm the robot motors are wired correctly. The left motor must be connected to the MOTOR1 connector on the motor controller board. The right motor connects to MOTOR2.
 
+## Limits
+
+The speed of the robot, for both linear and angular motion, is limited by the maximum RPM of each motor. The current motors and their respective controllers have a maximum rotational velocity of about 150 RPM. That translates to a maximum linear velocity of about 0.3 meters per second and an angular maximum of about 2.56 radians per second. Changing the radius of the drive sprocket or the length of the track will affect these maximums.
+
 ## Setting maximum motor RPM
 
-This is typically done using a slider widget. The minimum RPM setting where the motor still rotates is about 5 RPM. The maximum possible RPM for the motor is about 150 RPM. Therefore, a recommended range for the slider is 0 to 150, in increments of 5 RPM. Setting the maximum greater than 150 will have the same effect as setting it to 150. Setting the maximum RPM to less than 5 will prevent the motors from rotating. The maximum RPM setting is applied to both motors.
+This is typically done using a slider widget and is intended as a safety. It overrides the speed commands from the UI. The minimum RPM setting where the motor still rotates is about 5 RPM. The maximum possible RPM for the motor is about 150 RPM. Therefore, a recommended range for the slider is 0 to 150, in increments of 5 RPM. Setting the maximum greater than 150 will have the same effect as setting it to 150. Setting the maximum RPM to less than 5 will prevent the motors from rotating. The maximum RPM setting is applied to both motors.
 
 To configure the slider, select the **motor_speed** topic, choose **publish**, use the **rq_msgs/msg/MotorSpeed** interface, and the **max_rpm** attribute.
 
