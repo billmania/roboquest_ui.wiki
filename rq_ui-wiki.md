@@ -7,3 +7,5 @@ Documents from the rq_ui project
 
 # User guides
 [Adding a ROS node to Roboquest](https://github.com/billmania/roboquest_ui/wiki/Adding-a-ROS-node-to-Roboquest)
+
+[Control robot motion from the UI](https://github.com/billmania/roboquest_ui/wiki/Control-robot-motion-from-the-UI)
