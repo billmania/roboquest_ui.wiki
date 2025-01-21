@@ -1,6 +1,12 @@
-**Controlling robot motion using the UI**
+Applies to rq_core v24.1 and rq_ui v35.1
+
+# Controlling robot motion using the UI
 
 The robot is moved using its drive motors and the connected tracks. The motion is controlled by setting the rotational speed and direction. There are two controls related to the drive motors.
+
+## Wiring the motors
+
+Before making the following configuration changes, confirm the robot motors are wired correctly. The left motor must be connected to the MOTOR1 connector on the motor controller board. The right motor connects to MOTOR2.
 
 ## Setting maximum motor RPM
 
@@ -10,4 +16,12 @@ To configure the slider, select the **motor_speed** topic, choose **publish**, u
 
 ## Setting the speed and direction
 
-The robot is commanded to move 
+The robot is commanded to move by setting a linear velocity and an angular velocity. The Roboquest application software then converts and combines those two values into a specific RPM for each motor. The relevant pieces are the **cmd_vel** topic, **publish**, the **geometry_msgs/msg/TwistStamped** interface, and the two attributes **twist.angular.z** and **twist.linear.x**. Additionally, a scaling value is required for each attribute, in order to convert the widget or gamedpad values to angular and linear velocity.
+
+### joystick widget
+
+The joystick widget produces two floating point values, the first of which is from the horizontal axis and the second from the vertical. Because of that order, the attributes must be specified in the order **twist.angular.z;twist.linear.x**. To scale the values into radians per second and meters per second, set the scale parameters to **-0.0256;0.003**.
+
+### gamepad axes
+
+Configuring a gamepad to control robot motion is similar, with one major difference. The axes are not combined like the joystick widget. Therefore, there will be two rows in the gamepad configuration. Assign one of **twist.angular.z** and **twist.linear.x** to one axis and the remaining attribute to a separate axis. The attributes can be assigned to two vertical axes, two horizontal axes, or one of each. The topic and interface name are the same as the joystick widget, but the scale values are different. For **twist.angular.z** use a scale of -2.56 and for **twist.linear.x** use -0.3.
