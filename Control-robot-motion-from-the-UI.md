@@ -29,3 +29,5 @@ The joystick widget produces two floating point values, the first of which is fr
 ### gamepad axes
 
 Configuring a gamepad to control robot motion is similar, with one major difference. The axes are not combined like the joystick widget. Therefore, there will be two rows in the gamepad configuration. Assign one of **twist.angular.z** and **twist.linear.x** to one axis and the remaining attribute to a separate axis. The attributes can be assigned to two vertical axes, two horizontal axes, or one of each. The topic and interface name are the same as the joystick widget, but the scale values are different. For **twist.angular.z** use a scale of -2.56 and for **twist.linear.x** use -0.3.
+
+See [Configure a gamepad](https://github.com/billmania/roboquest_ui/wiki/Configure-a-gamepad) for more details about using a gamepad to control the drive motors.
