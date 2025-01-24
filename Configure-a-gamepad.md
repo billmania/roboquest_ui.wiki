@@ -25,3 +25,11 @@ Axes produce a value each time their position changes, including when they are r
 ### Gamepad triggers
 
 Triggers are a special case. Some gamepad models define them as a normal button, with only a state change. Others define them as a button, but include a numerical value. Yet other gamepad models define triggers as axes.
+
+## Controlling the robot
+
+Similar to the way UI widgets (buttons, sliders, and joysticks) are used to control the robot, a gamepad can control the robot. However since all of the gamepad's buttons and axes are grouped together, the gamepad has limitations which the UI widgets don't have.
+
+First, only the press of a gamepad button has an action. The release of the button is ignored. Next, each specific combination of interface and attributes can be assigned to up to one row in the gamepad configuration. If that same combination is assigned to more than one row, only the last row will be effective.
+
+
