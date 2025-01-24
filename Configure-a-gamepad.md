@@ -34,6 +34,19 @@ First, only the depress of a gamepad button has an action. The release of the bu
 
 Although the gamepad configuration UI will allow the same interface and attribute combination to more than one row, only the bottom-most row's configuration will be effective.
 
+### Specifying attributes
+
+Configuring a gamepad involves assigning combination of an interface and one or more attributes to buttons and axes. The interface is select from a pulldown menu. The choice of available attributes is set from the chosen interface. Each attribute entry field on the gamepad configuration UI must include at least on attribute and can include multiple attributes. Space characters are not allowed in the attribute field, except in a special case described further on. When multiple attributes are assigned, they must be separated from each other by a semi-colon.
+
+An attribute can also be configured with a constant value. The constant can be any of an integer, a floating point number, or a string. The constant follows the attribute and is separated from it by a colon. Examples of attribute assignments follow.
+
+```
+twist.angular.z
+twist.angular.z:1.9;twist.linear.x:0.2
+servo15.angle_deg;servo15.command_type:1
+set_motors:OFF
+```
+
 ### Configuring buttons
 
 ### Configuring axes
