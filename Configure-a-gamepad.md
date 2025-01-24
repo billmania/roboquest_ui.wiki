@@ -46,6 +46,20 @@ twist.angular.z:1.9;twist.linear.x:0.2
 servo15.angle_deg;servo15.command_type:1
 set_motors:OFF
 ```
+
+### Servos attributes usage
+
+The Servos interface has some extra complexity, compared to the other interfaces. The interface has a total of four possible attributes. To use the interface, choose one of the following:
+
+* angle_deg - set a specific, unsigned, integer degree position
+* angle_incr_deg - move the servo by a signed, integer quantity of degrees from its current position
+* speed_dps - move the servo a signed, integer quantity of degrees per second
+
+Each of these three attributes can also accept a constant value. However, unlike the other interfaces, the Servos interface requires a second attribute be included with the three attributes above. angle_deg must include command_type:1. angle_incr_deg must include command_type:2. Finally, speed_dps must include command_type:3.
+
+The special command_type:0 tells the Roboquest system to ignore all three attributes.
+
+
 ### Scaling values
 
 As stated earlier in this document, gamepad axes produce values in a narrow range. In order to convert the axis value to something actually useful, a scaling value can be provided. The scaling value is a signed, floating point value.
