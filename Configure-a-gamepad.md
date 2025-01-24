@@ -30,7 +30,7 @@ Triggers are a special case. Some gamepad models define them as a normal button,
 
 Similar to the way the UI widget types button, slider, and joystick are used to control the robot, a gamepad can control the robot. However, since all of the gamepad's buttons and axes are grouped together, the gamepad has limitations which the UI widgets don't have.
 
-First, only the depress of a gamepad button has an action. The release of the button is ignored. Next, each specific combination of interface and attributes can be assigned to either zero or one row in the gamepad configuration. If that same combination is assigned to more than one row, only the last row will be effective. Lastly, all of the buttons and axes are read and processed together, every 100 milliseconds. This has important implications.
+First, only the depress of a gamepad button has an action. The release of the button has no effect. Next, each specific combination of interface and attributes can be assigned to either zero or one row in the gamepad configuration. If that same combination is assigned to more than one row, only the last row will be effective. Lastly, all of the buttons and axes are read and processed together, every 100 milliseconds.
 
 Although the gamepad configuration UI will allow the same interface and attribute combination to more than one row, only the bottom-most row's configuration will be effective.
 
