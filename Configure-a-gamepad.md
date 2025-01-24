@@ -71,3 +71,5 @@ Since buttons do not produce a value, the first attribute assigned to a button m
 ### Configuring axes
 
 Axes do produce a value when their position is changed. That value is assigned to the first attribute specified, if the attribute doesn't also specify a constant. Before the value is actually assigned, it's multiplied by the value in the **scaling** field of the row.
+
+See [Control motion from the UI](https://github.com/billmania/roboquest_ui/wiki/Control-robot-motion-from-the-UI) for more context on controlling robot motion.
