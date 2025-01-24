@@ -3,7 +3,7 @@
 Applicable to rq_ui v34
 
 ## General details
-The Roboquest UI supports up to one gamepad instance of a few specific gamepads. The ID string for the supported gamepads are:
+The Roboquest UI supports up to one gamepad instance of two specific gamepads. The ID string for the supported gamepads, depending on the operating system and browser, are:
 
 * ©Microsoft Corporation Controller (STANDARD GAMEPAD Vendor: 045e Product: 028e)
 * 046d-c21d-Logitech Gamepad F310
