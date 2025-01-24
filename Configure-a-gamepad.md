@@ -46,10 +46,14 @@ twist.angular.z:1.9;twist.linear.x:0.2
 servo15.angle_deg;servo15.command_type:1
 set_motors:OFF
 ```
+### Scaling values
+
+As stated earlier in this document, gamepad axes produce values in a narrow range. In order to convert the axis value to something actually useful, a scaling value can be provided. The scaling value is a signed, floating point value.
 
 ### Configuring buttons
 
+Since buttons do not produce a value, the first attribute assigned to a button must include a constant.
+
 ### Configuring axes
 
-
-
+Axes do produce a value when their position is changed. That value is assigned to the first attribute specified, if the attribute doesn't also specify a constant. Before the value is actually assigned, it's multiplied by the value in the **scaling** field of the row.
