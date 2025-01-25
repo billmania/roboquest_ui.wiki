@@ -3,6 +3,8 @@ Documents from the rq_ui project
 # Design documents
 [User configurable ROS interface](https://github.com/billmania/roboquest_ui/wiki/User-configurable-ROS-interface)
 
+[Gamepad configuration requirements](https://github.com/billmania/roboquest_ui/wiki/Gamepad-configuration-requirements)
+
 # Theory of Operation
 
 # User guides
