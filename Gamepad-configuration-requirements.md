@@ -11,4 +11,4 @@ To be implemented in rq_ui v35.1
 1. when more than one attribute is assigned to a row, the attributes are separated by a semi-colon
 1. when more than one attribute is assigned to a row, all but the first attribute must include a constant
 1. attribute constant types must match the type of their associated attribute
-1. when a gamepad is enabled, UI joystick widget intervals will be disabled
+1. when a gamepad is enabled, UI joystick widget intervals will be disabled, fixed by [rq_ui PR 164](https://github.com/billmania/roboquest_ui/pull/164)
