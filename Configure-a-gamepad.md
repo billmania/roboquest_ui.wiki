@@ -76,4 +76,4 @@ Since buttons do not produce a value, the first attribute assigned to a button m
 
 Axes do produce a value, which changes when their position is changed. That value is assigned to the first attribute specified, if the attribute doesn't also specify a constant. Before the value is actually assigned, it's multiplied by the value in the **scaling** field of the row.
 
-See [Control motion from the UI](https://github.com/billmania/roboquest_ui/wiki/Control-robot-motion-from-the-UI) for more context on controlling robot motion.
+See [Control motion from the UI](https://github.com/billmania/roboquest_ui/wiki/Control-robot-motion-from-the-UI) for more context on controlling robot motion. For a list of which combinations of interface and attributes can be assigned to buttons and axes, see [Assigning attributes to gamepad](https://github.com/billmania/roboquest_ui/wiki/Assigning-attributes-to-gamepad)
