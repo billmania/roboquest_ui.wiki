@@ -66,10 +66,21 @@ Think of these as a control which is usually in one state. By squeezing the trig
 
 ## TwistStamped
 
-* twist.linear.x - The forward and back motion of the robot, expressed in floating point meters per second where positive values move the robot forward. The 
-
-* twist.angular.z
+* twist.linear.x - The forward and back motion of the robot, expressed in floating point meters per second where positive values move the robot forward. The robot is capable of a maximum speed around 0.3 meters per second.
+* twist.angular.z - The turning velocity of the robot, expressed in floating point radians per second where positive values turn the robot to the left. The robot is capable of a maximum rotational speed around 2.56 radians per second.
 
 ## Servos
 
+* servo#.angle_deg;servo#.command_type:1 - Moves the servo to a specific position, expressed in unsigned integer degrees, typically in the range [0, 180].
+* servo#.angle_incr_deg;servo#.command_type:2 - Increases or decreases the servo's current position, expressed as a signed integer. 
+* servo#.speed_dps;servo#.command_type:3 - Moves the servo from its current position, expressed in signed integer degrees per second.
+
 ## Control
+
+Each of the following requires one of the string constants ON, OFF, or IGNORE. ON provides power to the component, OFF removes power, and IGNORE doesn't change the current setting for the component.
+
+* set_charger
+* set_fet1
+* set_fet2
+* set_motors
+* set_servos
