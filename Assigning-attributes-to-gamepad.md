@@ -84,3 +84,25 @@ Each of the following requires one of the string constants ON, OFF, or IGNORE. O
 * set_fet2
 * set_motors
 * set_servos
+
+## MotorSpeed
+
+* max_rpm - Sets the maximum speed of both drive motors, expressed as unsigned integer RPMs in the range [0, 150].
+
+## GPIOOutput
+
+Each of the following requires one of the string constants INPUT or OUTPUT. The configuration of the pin remains set until it is explicitly changed.
+
+* gpio6_direction
+* gpio16_direction
+* gpio19_direction
+* gpio20_direction
+* gpio26_direction 
+
+And each of these following requires one of the string constants LOW or HIGH. The setting is ignored if the corresponding _direction attribute was assigned the constant INPUT.
+
+* gpio6_state
+* gpio16_state
+* gpio19_state
+* gpio20_state
+* gpio26_state
