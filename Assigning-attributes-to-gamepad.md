@@ -4,7 +4,7 @@ Applies to rq_ui v34.1
 
 This is not an exhaustive list of supported assignments. It is instead a collection of example assignments which are supported on MS-Windows systems using the Chrome browser.
 
-It's important to note that all of the buttons, triggers, and axes on the gamepad or read and processed together. Also, buttons and triggers are only read when they're depressed. They have no effect when they are released or are in their released state. Axes, on the other hand, produce values at all times, whether they're in their released state or not.
+It's important to note that all of the buttons, triggers, and axes on the gamepad or read and processed together. Also, buttons and triggers are only read when they're depressed. They have no effect when they are released or are in their released state. Axes, on the other hand, produce values at all times, so their released state is usable, too.
 
 ## Buttons
 
