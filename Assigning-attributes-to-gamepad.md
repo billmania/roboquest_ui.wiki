@@ -1,6 +1,6 @@
 # Assigning attributes to gamepad buttons and axes
 
-Applies to rq_ui v34.1
+Applies to rq_ui v35.1
 
 This is not an exhaustive list of supported assignments. It is instead a collection of example assignments which are supported on MS-Windows systems using the Chrome browser.
 
@@ -38,6 +38,12 @@ servo1.angle_deg:90;servo1.command_type:1
 
 ### Drive motors
 
+Drive motors are also not a good candidate for button, unless the configuration is to stop all motion. This would enable a button to implement an "emergency stop" capability, using the TwistStamped interface.
+
+```
+twist.linear.x:0.0;twist.angular.z:0.0'
+```
+
 ## Triggers
 
 Think of these as a control which is usually in one state. By squeezing the trigger, it can be changed to a different state, with a numerical value, but, when released returns to the default value.
@@ -55,3 +61,15 @@ Think of these as a control which is usually in one state. By squeezing the trig
 ### Servos
 
 ### Drive motors
+
+# Attribute descriptions
+
+## TwistStamped
+
+* twist.linear.x - The forward and back motion of the robot, expressed in floating point meters per second where positive values move the robot forward. The 
+
+* twist.angular.z
+
+## Servos
+
+## Control
