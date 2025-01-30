@@ -24,7 +24,7 @@ Axes produce a value each time their position changes, including when they are r
 
 ### Gamepad triggers
 
-Triggers are a special case. Some gamepad models define them as a normal button, with only a state change. Others define them as a button, but include a numerical value. Yet other gamepad models define triggers as axes with variable values.
+Triggers are a special case. The Chrome browser defines them as a button which produces both a "pressed" state and a value. The Firefox browser defines them as an axis.
 
 ## Controlling the robot
 
