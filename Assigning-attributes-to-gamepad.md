@@ -2,7 +2,7 @@
 
 Applies to rq_ui v35.1
 
-This is not an exhaustive list of supported assignments. It is instead a collection of example assignments which are supported on MS-Windows systems using the Chrome browser.
+This is not an exhaustive list of the possible permutations of attribute assignments. It is instead a collection of example assignments which are supported on the Chrome browser. All but the trigger assignments are also supported on the Firefox browser.
 
 Also, buttons and triggers are only read when they're depressed. They have no effect when they are released or are in their released state. Axes, on the other hand, produce values at all times, so their released state is usable, too.
 
