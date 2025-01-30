@@ -13,3 +13,5 @@ Documents from the rq_ui project
 [Control robot motion from the UI](https://github.com/billmania/roboquest_ui/wiki/Control-robot-motion-from-the-UI)
 
 [Configuring a gamepad](https://github.com/billmania/roboquest_ui/wiki/Configure-a-gamepad)
+
+[Assigning attributes to gamepad](https://github.com/billmania/roboquest_ui/wiki/Assigning-attributes-to-gamepad)
