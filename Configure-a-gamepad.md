@@ -6,9 +6,13 @@ Applicable to rq_ui v34
 The Roboquest UI supports up to one gamepad instance of two specific gamepads. The ID string for the supported gamepads, depending on the operating system and browser, are:
 
 * ©Microsoft Corporation Controller (STANDARD GAMEPAD Vendor: 045e Product: 028e)
+    * Firefox on MS-Windows
 * 046d-c21d-Logitech Gamepad F310
+    * Firefox on ubuntu
 * Logitech Gamepad F310 (STANDARD GAMEPAD Vendor: 046d Product: c21d)
+    * Chrome on ubuntu 
 * Xbox 360 Controller (XInput STANDARD GAMEPAD)
+    * Chrome on MS-Windows
 
 Gamepads are only capable of publishing information to the Roboquest system. They cannot consume and display information. Each gamepad model provides a mix of buttons and axes.
 
