@@ -38,7 +38,7 @@ servo1.angle_deg:90;servo1.command_type:1
 
 ### Drive motors
 
-Drive motors are also not a good candidate for button, unless the configuration is to stop all motion. This would enable a button to implement an "emergency stop" capability, using the TwistStamped interface.
+Drive motors are also not a good candidate for a button, unless the intent is to stop all motion. This would enable a button to implement an "emergency stop" capability, using the TwistStamped interface.
 
 ```
 twist.linear.x:0.0;twist.angular.z:0.0'
@@ -46,7 +46,7 @@ twist.linear.x:0.0;twist.angular.z:0.0'
 
 ## Triggers
 
-Think of these as a control which is usually in one state. By squeezing the trigger, it can be changed to a different state, with a numerical value, but, when released returns to the default value.
+Think of these like a button, but by squeezing the trigger, it can be changed to a different state, with a numerical value and when released returns to the default value.
 
 ### Switches
 
