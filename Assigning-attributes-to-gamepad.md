@@ -18,14 +18,14 @@ twist.angular.z
 ```
 In this format, the value of the gamepad joystick or trigger will be assigned to the attribute. It may be obvious, then, that this attribute format won't work for a button, because a button doesn't produce a value.
 
-Each attribute can include a constant. The constant can be any of an integer or floating point value, signed or not. The constant can also be a string. A constant is never surrounded with apostrophes or quotation marks. It is specified after the attribute and separated from it by a colon.
+Each attribute can include a constant. The constant can be any of an integer or floating point value, signed or not. The constant can also be a string. A constant is never surrounded with apostrophes or quotation marks. It is specified after the attribute and separated from it by a colon. **I now realize an equal sign would be much more intuitive**
 ```
 twist.angular.z:-0.1
 ```
 This attribute assignment would work with a button. Each time the button is pressed, the attribute will be assigned the value -0.1. It may not be obvious that using this format with a joystick or trigger is allowed, but will always ignore the actual value of the joystick or trigger.
 
 
-For maximum flexibility in assigning attributes, multiple attributes can be assigned to a single button, trigger, or joystick, in almost any combination of the above formats. The one constraint is that a joystick or trigger will only assign its value to the first attribute (and only if the attribute doesn't include a constant). Multiple attributes are separated from each other by a semi-colon.
+For maximum flexibility in assigning attributes, multiple attributes can be assigned to a single button, trigger, or joystick, in almost any combination of the above formats. The one constraint is that a joystick or trigger will only assign its value to the first attribute (and only if the attribute doesn't include a constant). Multiple attributes are separated from each other by a semi-colon. **Maybe allowing either a semi-colon or a comma will be helpful.**
 
 ```
 twist.angular.z;twist.linear.x:0.2 # for a joystick
@@ -34,7 +34,7 @@ servo1.angle_deg:servo1.command_type:1
 set_motors:ON;set_fet1:OFF;set_charger:ON # for a single button to set three switches
 ```
 
-The attributes assigned to a single joystick, trigger, or button must all be from the interface assigned to that device.
+The attributes assigned to a single joystick, trigger, or button must all be from the interface assigned to that device. In other words, if the interface is TwistStamped, none of the servo attributes can be specified.
 
 ## Buttons
 
@@ -86,7 +86,14 @@ Think of these like a button, but by squeezing the trigger, it can be changed to
 
 ### Switches
 
+While it's possible to use a joystick like a switch, it's not an efficient use. In order to use a joystick as a switch, the attribute requires a constant.
+
 ### Servos
+
+Joysticks produce values in the range [-1.0, 1.0]. The angle_deg attribute isn't a good candidate because its range is [0, 1].
+
+servo1.angle_incr_deg:5;servo1.command_type:2
+servo2.speed_dps:1;servo2.command_type:3
 
 ### Drive motors
 
