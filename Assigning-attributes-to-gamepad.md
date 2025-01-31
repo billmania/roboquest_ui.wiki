@@ -8,6 +8,34 @@ Also, attributes assigned to buttons and triggers are only used when they're dep
 
 It's important to note that all of the buttons, triggers, and axes on the gamepad are read and processed together, on each loop. They're also processed in the order shown on the gamepad configuration table. Because of this, when the same attribute is assigned to more than one row and both rows are activated at the same time, only the last row's assignment will be used.
 
+## How attribute assignment works
+
+To begin, space characters are not allowed in the attribute assignment field.
+
+The simplest way an attribute is assigned to a gamepad is one attribute, with no constant.
+```
+twist.angular.z
+```
+In this format, the value of the gamepad joystick or trigger will be assigned to the attribute. It may be obvious, then, that this attribute format won't work for a button, because a button doesn't produce a value.
+
+Each attribute can include a constant. The constant can be any of an integer or floating point value, signed or not. The constant can also be a string. A constant is never surrounded with apostrophes or quotation marks. It is specified after the attribute and separated from it by a colon.
+```
+twist.angular.z:-0.1
+```
+This attribute assignment would work with a button. Each time the button is pressed, the attribute will be assigned the value -0.1. It may not be obvious that using this format with a joystick or trigger is allowed, but will always ignore the actual value of the joystick or trigger.
+
+
+For maximum flexibility in assigning attributes, multiple attributes can be assigned to a single button, trigger, or joystick, in almost any combination of the above formats. The one constraint is that a joystick or trigger will only assign its value to the first attribute (and only if the attribute doesn't include a constant). Multiple attributes are separated from each other by a semi-colon.
+
+```
+twist.angular.z;twist.linear.x:0.2 # for a joystick
+twist.angular.z:0.0;twist.linear.x:0.0 # for a button as the brakes
+servo1.angle_deg:servo1.command_type:1
+set_motors:ON;set_fet1:OFF;set_charger:ON # for a single button to set three switches
+```
+
+The attributes assigned to a single joystick, trigger, or button must all be from the interface assigned to that device.
+
 ## Buttons
 
 Think of these like a light switch, where something is turned OFF or ON, or set to a fixed value or position, and remains that way for a while. Since buttons do not produce a separate value, all attributes assigned to a button must include a constant.
