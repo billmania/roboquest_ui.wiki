@@ -80,7 +80,14 @@ Think of these like a button, but by squeezing the trigger, it can be changed to
 
 ### Servos
 
-Triggers are useful for command servos to specific position 
+Triggers are useful for commanding servos.
+
+```
+servo4.angle_deg;servo4.command_type:1 # set the servo position, release back to 0
+servo5.angle_incr_deg;servo5.command_type:2 # increment the servo position (only positive) and leave it there
+servo6.speed_dps;servo6.command_type:3 # move the servo (only positive), release stops
+```
+ 
 ### Drive motors
 
 ## Joysticks
