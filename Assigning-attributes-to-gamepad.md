@@ -69,26 +69,31 @@ servo1.angle_deg:90;servo1.command_type:1
 Drive motors are also not a good candidate for a button, unless the intent is to stop all motion. This would enable a button to implement an "emergency stop" capability, using the TwistStamped interface.
 
 ```
-twist.linear.x:0.0;twist.angular.z:0.0'
+twist.linear.x:0.0;twist.angular.z:0.0
 ```
 
 ## Triggers
 
-Think of these like a button, but by squeezing the trigger, it can be changed to a different state, with a numerical value and when released returns to the default value.
+Think of these like a button, but by squeezing the trigger, it can be changed to a different state, with a numerical value and when released returns to the default value. Triggers produce values in the range [0.0, 1.0].
 
 ### Switches
 
 ### Servos
 
-Triggers are useful for commanding servos.
-
 ```
 servo4.angle_deg;servo4.command_type:1 # set the servo position, release back to 0
-servo5.angle_incr_deg;servo5.command_type:2 # increment the servo position (only positive) and leave it there
-servo6.speed_dps;servo6.command_type:3 # move the servo (only positive), release stops
+servo5.angle_incr_deg;servo5.command_type:2 # increment the servo position (scaling sign sets direction) and leave it there
+servo6.speed_dps;servo6.command_type:3 # move the servo (scaling sign sets direction), release stops
 ```
  
 ### Drive motors
+
+Use the scaling sign to set the direction.
+
+```
+twist.linear.x
+twist.angular.z
+```
 
 ## Joysticks
 
@@ -98,7 +103,7 @@ While it's possible to use a joystick like a switch, it's not an efficient use. 
 
 ### Servos
 
-Joysticks produce values in the range [-1.0, 1.0]. The angle_deg attribute isn't a good candidate because its range is [0, 1]. See the Attributes decsription section below, for the details of the command_type attribute.
+Joysticks produce values in the range [-1.0, 1.0]. The angle_deg attribute isn't a good candidate because its range is [0, 1]. See the Attributes description section below, for the details of the command_type attribute.
 
 ```
 servo1.angle_incr_deg:5;servo1.command_type:2
