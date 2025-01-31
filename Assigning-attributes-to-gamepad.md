@@ -106,3 +106,5 @@ And each of these following requires one of the string constants LOW or HIGH. Th
 * gpio19_state
 * gpio20_state
 * gpio26_state
+
+More information about using the GPIOOutput interface is available in the [GPIO control](https://github.com/billmania/roboquest_core/wiki/GPIO-control) page.
