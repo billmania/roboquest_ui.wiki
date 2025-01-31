@@ -80,6 +80,7 @@ Think of these like a button, but by squeezing the trigger, it can be changed to
 
 ### Servos
 
+Triggers are useful for command servos to specific position 
 ### Drive motors
 
 ## Joysticks
@@ -90,13 +91,26 @@ While it's possible to use a joystick like a switch, it's not an efficient use. 
 
 ### Servos
 
-Joysticks produce values in the range [-1.0, 1.0]. The angle_deg attribute isn't a good candidate because its range is [0, 1].
+Joysticks produce values in the range [-1.0, 1.0]. The angle_deg attribute isn't a good candidate because its range is [0, 1]. See the Attributes decsription section below, for the details of the command_type attribute.
 
+```
 servo1.angle_incr_deg:5;servo1.command_type:2
 servo2.speed_dps:1;servo2.command_type:3
+```
 
 ### Drive motors
 
+Joysticks are the best match for controlling drive motors. Since the value range of gamepad joysticks are [-1.0, 1.0], an appropriate signed scaling floating point value is required. 
+
+On a vertical joystick:
+```
+twist.linear.x
+```
+
+and on a horizontal joystick:
+```
+twist.angular.z
+```
 # Attribute descriptions
 
 ## TwistStamped
