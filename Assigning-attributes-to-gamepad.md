@@ -123,7 +123,7 @@ and on a horizontal joystick:
 ```
 twist.angular.z
 ```
-# Attribute descriptions
+# Interface attribute descriptions
 
 ## TwistStamped
 
