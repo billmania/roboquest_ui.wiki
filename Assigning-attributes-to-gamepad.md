@@ -52,10 +52,14 @@ set_fet1:OFF
 
 ### Servos
 
-Servos are not a typical candidate for a button, because buttons don't produce a value. However, servos can still be controlled by a button using the Servos interface. Examples are:
+Buttons, including D-PADs, can be used to control servos but, because buttons don't produce a value, the attributes always require constants. Servos can be controlled by a button using the Servos interface. Examples are:
 
 ```
-servo1.angle_deg:45;servo1.command_type:1
+servo1.angle_deg:45;servo1.command_type:1 # moves the servo to a specific position
+
+servo1.speed_dps:2;servo1.command_type:3 # starts the servo moving and doesn't stop it
+
+servo1.angle_incr_deg:10;servo1.command_type:2 # increments the servo's position
 ```
 
 Bear in mind that servo1 will remain at position 45 when the button is released. To return the servo to a "default" position would require assigning something like the following example to a separate button:
