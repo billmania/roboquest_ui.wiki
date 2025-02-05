@@ -70,10 +70,10 @@ servo1.angle_deg:90;servo1.command_type:1
 
 ### Drive motors
 
-Drive motors are also not a good candidate for a button, unless the intent is to stop all motion. This would enable a button to implement an "emergency stop" capability, using the TwistStamped interface.
+Buttons can be used to set a precise linear and angular velocity and will stop the robot when the button is released.
 
 ```
-twist.linear.x:0.0;twist.angular.z:0.0
+twist.linear.x:0.1;twist.angular.z:1.0
 ```
 
 ## Triggers
@@ -82,12 +82,14 @@ Think of these like a button, but by squeezing the trigger, it can be changed to
 
 ### Switches
 
+```
+set_motors:OFF # cut power from the drive motors
+```
+
 ### Servos
 
 ```
 servo4.angle_deg;servo4.command_type:1 # set the servo position, release back to 0
-servo5.angle_incr_deg;servo5.command_type:2 # increment the servo position (scaling sign sets direction) and leave it there
-servo6.speed_dps;servo6.command_type:3 # move the servo (scaling sign sets direction), release stops
 ```
  
 ### Drive motors
@@ -110,8 +112,8 @@ While it's possible to use a joystick like a switch, it's not an efficient use. 
 Joysticks produce values in the range [-1.0, 1.0]. The angle_deg attribute isn't a good candidate because its range is [0, 1]. See the Attributes description section below, for the details of the command_type attribute.
 
 ```
-servo1.angle_incr_deg:5;servo1.command_type:2
-servo2.speed_dps:1;servo2.command_type:3
+servo1.angle_incr_deg:5;servo1.command_type:2 # increment the servo's position
+servo2.speed_dps:1;servo2.command_type:3 # move the servo at specific speed
 ```
 
 ### Drive motors
