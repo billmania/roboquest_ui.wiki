@@ -10,7 +10,7 @@ Before making the following configuration changes, confirm the robot motors are 
 
 ## Limits
 
-The speed of the robot, for both linear and angular motion, is limited by the maximum RPM of each motor. The current motors and their respective controllers have a maximum rotational velocity of about 150 RPM. That translates to a maximum linear velocity of about 0.3 meters per second and an angular maximum of about 2.56 radians per second. Changing the radius of the drive sprocket or the length of the track will affect these maximums.
+The speed of the robot, for both linear and angular motion, is limited by the maximum RPM of each motor. The current motors and their respective controllers have a maximum rotational velocity of about 150 RPM. That translates to a maximum linear velocity of about 0.3 meters per second and an angular maximum of about 2.56 radians per second. Changing the radius of the drive sprocket will affect these maximums.
 
 ## Setting maximum motor RPM
 
