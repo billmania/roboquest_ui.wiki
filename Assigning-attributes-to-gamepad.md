@@ -6,7 +6,7 @@ This is not an exhaustive list of the possible permutations of attribute assignm
 
 Also, attributes assigned to buttons and triggers are only used when they're depressed. It's not possible to assign a separate attribute assignment to be used when the button or trigger is released. Axes, on the other hand, produce values at all times, regardless of whether they're deflected from their rest position or at the rest position.
 
-It's important to note that all of the buttons, triggers, and axes on the gamepad are read and processed together, on each loop. They're also processed in the order shown on the gamepad configuration table. Because of this, when the same attribute is assigned to more than one row and both rows are activated at the same time, only the last row's assignment will be used.
+It's important to note that all of the buttons, triggers, and axes on the gamepad are read and processed together, on each loop. They're also processed in the order shown on the gamepad configuration table. Because of this, when the same attribute is assigned to more than one row and two or more of those rows are activated at the same time, only the last row's assignment will be used.
 
 ## How attribute assignment works
 
