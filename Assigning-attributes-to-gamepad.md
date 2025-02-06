@@ -134,7 +134,7 @@ twist.angular.z
 ## TwistStamped
 
 * twist.linear.x - The forward and back motion of the robot, expressed in floating point meters per second where positive values move the robot forward. The robot is capable of a maximum speed around **0.46 meters per second**.
-* twist.angular.z - The turning velocity of the robot, expressed in floating point radians per second where positive values turn the robot to the left. The robot is capable of a maximum rotational speed around **0.39 radians per second**.
+* twist.angular.z - The turning velocity of the robot, expressed in floating point radians per second where positive values turn the robot to the left. The robot is capable of a maximum rotational speed around **3.93 radians per second**.
 
 ## Servos
 
