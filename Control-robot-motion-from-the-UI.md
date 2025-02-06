@@ -10,7 +10,7 @@ Before making the following configuration changes, confirm the robot motors are 
 
 ## Limits
 
-The speed of the robot, for both linear and angular motion, is limited by the maximum RPM of each motor. The current motors and their respective controllers have a maximum rotational velocity of about 150 RPM. That translates to a maximum linear velocity of about 0.3 meters per second and an angular maximum of about 2.56 radians per second. Changing the radius of the drive sprocket will affect these maximums.
+The speed of the robot, for both linear and angular motion, is limited by the maximum RPM of each motor. The current motors and their respective controllers have a maximum rotational velocity of about 150 RPM. That translates to a maximum linear velocity of about **0.46 meters per second** and an angular maximum of about **0.39 radians per second**. Changing the radius of the drive sprocket will affect these maximums.
 
 ## Setting maximum motor RPM
 
@@ -24,10 +24,10 @@ The robot is commanded to move by setting a linear velocity and an angular veloc
 
 ### joystick widget
 
-The joystick widget produces two floating point values, the first of which is from the horizontal axis and the second from the vertical. Because of that order, the attributes must be specified in the order **twist.angular.z;twist.linear.x**. To scale the values into radians per second and meters per second, set the scale parameters to **-0.0256;0.003**.
+The joystick widget produces two floating point values, the first of which is from the horizontal axis and the second from the vertical. Because of that order, the attributes must be specified in the order **twist.angular.z;twist.linear.x**. To scale the values into radians per second and meters per second, set the scale parameters to **-0.0039;0.0046**.
 
 ### gamepad axes
 
-Configuring a gamepad to control robot motion is similar, with one major difference. The axes are not combined like the joystick widget. Therefore, there will be two rows in the gamepad configuration. Assign one of **twist.angular.z** and **twist.linear.x** to one axis and the remaining attribute to a separate axis. The attributes can be assigned to two vertical axes, two horizontal axes, or one of each. The topic and interface name are the same as the joystick widget, but the scale values are different. For **twist.angular.z** use a scale of -2.56 and for **twist.linear.x** use -0.3.
+Configuring a gamepad to control robot motion is similar, with one major difference. The axes are not combined like the joystick widget. Therefore, there will be two rows in the gamepad configuration. Assign one of **twist.angular.z** and **twist.linear.x** to one axis and the remaining attribute to a separate axis. The attributes can be assigned to two vertical axes, two horizontal axes, or one of each. The topic and interface name are the same as the joystick widget, but the scale values are different. For **twist.angular.z** use a scale of -0.39 and for **twist.linear.x** use -0.46.
 
 See [Configure a gamepad](https://github.com/billmania/roboquest_ui/wiki/Configure-a-gamepad) for more details about using a gamepad to control the drive motors. [Assigning attributes to gamepad](https://github.com/billmania/roboquest_ui/wiki/Assigning-attributes-to-gamepad) has a complete description of all of the attributes and examples of using them.
