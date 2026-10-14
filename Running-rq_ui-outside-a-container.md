@@ -5,3 +5,9 @@ Running the Roboquest browser UI backend outside a docker container is non-trivi
 4. source install/setup.bash
 5. npx generate-ros-messages
 6. export ROS_DOMAIN_ID=##
+7. Install ros_interfaces.js
+    1. cd roboquest_ui/src
+    2. cp ros_interfaces.js ../public/js
+    3. sed -i 's/module.exports =/const ros =/' ../public/js/ros_interfaces.js
+8. cd roboquest_ui
+9. node src/rq_server.js
