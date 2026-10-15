@@ -1,3 +1,4 @@
+# Running the code
 Running the Roboquest browser UI backend outside a docker container is non-trivial, but can be done.
 1. cd roboquest/ros2ws
 2. source /opt/ros/humble/setup.bash
@@ -13,4 +14,9 @@ Running the Roboquest browser UI backend outside a docker container is non-trivi
     3. sed -i 's/module.exports =/const ros =/' ../public/js/ros_interfaces.js
 8. cd roboquest/ros2ws/src/roboquest_ui
 9. adjust RQ_PARAMS.SERVER_PORT_NUMBER and RQ_PARAMS.LOG_FILE
-9. node src/rq_server.js OR node inspect src/rq_server.js
+9. node src/rq_server.js
+
+# Debugging the code
+Prepare for debugging by following the Running procedure above.
+[NodeJS Debugger](https://nodejs.org/download/release/latest-v24.x/docs/api/debugger.html)
+1.  node inspect src/rq_server.js
