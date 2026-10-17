@@ -15,6 +15,7 @@ Running the Roboquest browser UI backend outside a docker container is non-trivi
     3. sed -i '/^export default ros/d' ../public/js/ros_interfaces.js
 8. cd roboquest/ros2ws/src/roboquest_ui
 9. adjust RQ_PARAMS in src/params.js
+9. adjust logger default level in src/logger.js
 9. node src/rq_server.js
 
 # Debugging the code
