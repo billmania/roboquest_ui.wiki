@@ -17,6 +17,7 @@ Running the Roboquest browser UI backend outside a docker container is non-trivi
 9. adjust RQ_PARAMS in src/params.js
 9. adjust logger default level in src/logger.js
 9. node src/rq_server.js
+10. pkill -f -9 'node src/rq_server.js'
 
 # Debugging the code
 Prepare for debugging by following the Running procedure above.
