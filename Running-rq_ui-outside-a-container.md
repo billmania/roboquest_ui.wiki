@@ -12,7 +12,7 @@ Running the Roboquest browser UI backend outside a docker container is non-trivi
 7. Install ros_interfaces.js
     1. cd roboquest/ros2ws/src/roboquest_ui/src
     2. cp ros_interfaces.js ../public/js
-    3. sed -i 's/module.exports =/const ros =/' ../public/js/ros_interfaces.js
+    3. sed -i '/^export default ros/d' ../public/js/ros_interfaces.js
 8. cd roboquest/ros2ws/src/roboquest_ui
 9. adjust RQ_PARAMS in src/params.js
 9. node src/rq_server.js
