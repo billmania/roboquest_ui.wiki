@@ -11,4 +11,4 @@ The log entries from rq_core, where the script is actually executed, can be foun
 ## For the script itself
 Log entries from the script are collected in /opt/persist/scripts, if you followed the example in sample_user_script.py.
 ## For the rq_ui frontend
-Any log entries from the frontend are recorded in /opt/persiste/rq_server.log.
+Any log entries from the frontend are recorded in /opt/persist/rq_server.log.
