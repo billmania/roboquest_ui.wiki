@@ -1,5 +1,7 @@
 rq_ui v37 enhanced the Button widget, allowing it to execute a user-provided script on the robot.
 
+This facility is similar to [Add a ROS node to roboquest](https://github.com/billmania/roboquest_ui/wiki/Adding-a-ROS-node-to-Roboquest), with one major difference. The script described here requires a browser UI button to start it.
+
 The script is executed as a separate process within the same rq_core docker container. The OS version inside the container is ubuntu 22.04.5 LTS and the Python version is 3.10.12.
 
 # Setup
