@@ -4,7 +4,7 @@ The script is executed as a separate process within the same rq_core docker cont
 
 # Setup
 On the robot, create the directory /opt/persist/scripts. Change both its owner and group to **roboquest**. Change the mode to **0750**.
-Place your Python 3.10 script in the directory /opt/persist/scripts. There is a sample script at [text](url)
+Place your Python 3.10 script in the directory /opt/persist/scripts. There is a sample script at [sample_user_script.py](https://github.com/billmania/roboquest_core/raw/refs/heads/138-implement-the-run_user_script-service/scripts/sample_user_script.py)
 # Log files
 ## On the rq_core backend
 The log entries from rq_core, where the script is actually executed, can be found in the /opt/docker/volumes/ros_logs/_data directory on the robot, in a file matching the pattern 'python3*.log'. There are many files like this, for example python3_32_1792504935750.log.
