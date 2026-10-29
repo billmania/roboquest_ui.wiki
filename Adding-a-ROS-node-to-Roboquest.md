@@ -1,6 +1,7 @@
 **Adding a ROS node to the Roboquest application**
 
 This facility is similar to [Run a script from the browser UI](https://github.com/billmania/roboquest_ui/wiki/Run-a-script-from-the-browser-UI) with one major difference. The ROS node described here is started automatically when the robot boots and normally is always running.
+For an example of adding a more complex ROS node, see [Adding a complex ROS node](https://github.com/billmania/roboquest_ui/wiki/Example-adding-a-complex-ROS-node).
 
 There are a few steps required in order to add a ROS node to the Roboquest application. They are:
 1. Write the node in Python for ROS Humble and place it on the robot
