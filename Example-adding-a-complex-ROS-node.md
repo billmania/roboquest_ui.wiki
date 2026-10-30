@@ -1,6 +1,6 @@
 The wiki page [Adding a ROS node to Roboquest](https://github.com/billmania/roboquest_ui/wiki/Adding-a-ROS-node-to-Roboquest) describes the procedure for adding a simple ROS node to the Roboquest application. This page provides the details for adding a more complex ROS node. It builds upon the simple example.
 
-## What the examples demonstrates
+## What the example demonstrates
 
 The ROS node in this example demonstrates several standard ROS features.
 
@@ -10,7 +10,7 @@ The ROS node in this example demonstrates several standard ROS features.
 * the structure of a ROS node in Python
 * Python coding style
 
-## Installing the more complex example
+## Installing the example
 
 The source code for the complex example can be retrieved from [example_complx_node.py](https://github.com/billmania/roboquest_core/raw/refs/heads/main/roboquest_core/example_complex_node.py). Use this node in the section [Write the node and place it on the robot](https://github.com/billmania/roboquest_ui/wiki/Adding-a-ROS-node-to-Roboquest#write-the-node-in-python-for-ros-humble-and-place-it-on-the-robot).
 
@@ -48,6 +48,31 @@ In the value configuration, before telemetry, insert the following:
 ## Updating ros_interfaces.js
 
 The Roboquest browser GUI is written in Javascript. The file ros_interfaces.js defines how the Javascript code can interact with the Roboquest ROS backend server. To add support for the complex example, N parts of ros_interfaces.js must be updated:
-*   
+
+### destinationMap
+
+Add 'servo_trigger_status' to the topic section and 'servo_trigger' to the service section.
+
+### interfacesMap
+
+Insert the following:
+
+```
+servo_trigger_status: 'actionlib_msgs/msg/GoalStatus',
+servo_trigger: 'std_srvs/srv/Trigger',
+```
+
+### attributesLists
+
+Insert the following:
+
+```
+    'actionlib_msgs/msg/GoalStatus': [
+      'status:X',
+      'goal_id.stmp.sec'
+    ],
+    'std_srvs/srv/Trigger': [
+    ],
+```
 
 
