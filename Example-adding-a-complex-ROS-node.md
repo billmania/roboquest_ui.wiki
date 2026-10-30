@@ -19,6 +19,21 @@ A launch file is included for this complex example and is available from [exampl
 ## Updating widget_interface.js
 
 The Roboquest browser GUI uses widgets to configure the specific details of the GUI. The details of how each type of widget can interact with the ROS services and topics, the widget_interface.js file provides those details.
+
+Two widgets are updated to work with the complex example: Button and Value.
+
+### Button
+
+In the button configuration, between control_hat and run_user_script, insert the following:
+```
+       servo_trigger: {
+         'std_srvs/srv/Trigger': [
+         ]
+       },
+
+```
+### Value
+
 ## Updating ros_interfaces.js
 
 The Roboquest browser GUI is written in Javascript. The file ros_interfaces.js defines how the Javascript code can interact with the Roboquest ROS backend server. To add support for the complex example, N parts of ros_interfaces.js must be updated:
