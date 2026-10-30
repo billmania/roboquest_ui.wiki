@@ -64,7 +64,10 @@ The Roboquest browser GUI is written in Javascript. The file /opt/persist/ui/ros
 
 ### destinationMap
 
-Add 'servo_trigger_status' to the topic section and 'servo_trigger' to the service section.
+```
+# Add 'servo_trigger_status' to the topic section
+# Add 'servo_trigger' to the service section
+```
 
 ### interfacesMap
 
