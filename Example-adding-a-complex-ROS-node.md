@@ -26,7 +26,7 @@ A launch file is included for this complex example and is available from [exampl
 
 ```
 cd /opt/persist/nodes
-wget -O user_node.launch.py https://github.com/billmania/roboquest_core/raw/refs/heads/main/launch/example_nodes.launch.py
+wget -O user_nodes.launch.py https://github.com/billmania/roboquest_core/raw/refs/heads/main/launch/example_nodes.launch.py
 ```
 
 ## Updating widget_interface.js
