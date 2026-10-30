@@ -75,4 +75,15 @@ Insert the following:
     ],
 ```
 
+### interfaceObjects
+
+Insert the following:
+
+```
+    'std_srvs/srv/Trigger': {
+      reset: function () {
+      }
+    },
+
+```
 
