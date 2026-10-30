@@ -9,6 +9,7 @@ The ROS node in this example demonstrates several standard ROS features.
 * providing a service
 * calling a service
 * publishing topics
+* use dynamic ROS parameters
 * the structure of a ROS node in Python
 * Python coding style
 
