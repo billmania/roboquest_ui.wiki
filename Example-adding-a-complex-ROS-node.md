@@ -89,6 +89,8 @@ Insert the following:
 
 ## Restarting Roboquest
 
+Because the frontend doesn't connect with a particular backend feature until that feature is associated with a browser GUI widget, the Roboquest application will require two restarts. The first restart is after ros_interfaces.js and widget_interface.js have been modified, so the browser GUI will know about the new service and topic. Then, after adding a Button widget and Value widget, which use the /servo_trigger service and /servo_trigger_status topic respectively, the application must be restarted again.
+
 On the robot, as the user roboquest, restart the Roboquest application with
 ```
 sudo systemctl reboot
