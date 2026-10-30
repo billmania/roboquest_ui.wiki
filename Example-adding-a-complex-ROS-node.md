@@ -1,3 +1,5 @@
+This feature requires rq_core v26 and rq_ui v37.
+
 The wiki page [Adding a ROS node to Roboquest](https://github.com/billmania/roboquest_ui/wiki/Adding-a-ROS-node-to-Roboquest) describes the procedure for adding a simple ROS node to the Roboquest application. This page provides the details for adding a more complex ROS node. It builds upon the simple example.
 
 ## What the example demonstrates
