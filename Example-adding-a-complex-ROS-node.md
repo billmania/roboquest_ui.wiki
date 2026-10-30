@@ -19,8 +19,6 @@ The source code for the complex example can be retrieved from [example_complex_n
 
 ```
 cd /opt/persist/nodes
-wget https://github.com/billmania/roboquest_core/raw/refs/heads/main/roboquest_core/```
-cd /opt/persist/nodes
 wget https://github.com/billmania/roboquest_core/raw/refs/heads/main/roboquest_core/example_complex_node.py
 chmod +x example_complex_node.py
 ```
