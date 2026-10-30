@@ -29,23 +29,6 @@ A launch file is included for this complex example and is available from [exampl
 cd /opt/persist/nodes
 wget -O user_nodes.launch.py https://github.com/billmania/roboquest_core/raw/refs/heads/main/launch/example_nodes.launch.py
 ```
-```
-
-A launch file is included for this complex example and is available from [example_nodes.launch.py](https://github.com/billmania/roboquest_core/raw/refs/heads/main/launch/example_nodes.launch.py). Use it in the section [Write a launch file and place it on the robot](https://github.com/billmania/roboquest_ui/wiki/Adding-a-ROS-node-to-Roboquest#write-a-ros-humble-launch-file-and-place-it-on-the-robot). Remember to set the name to **user_nodes.launch.py**.
-
-```
-cd /opt/persist/nodes
-wget -O user_nodes.launch.py https://github.com/billmania/roboquest_core/raw/refs/heads/main/launch/example_nodes.launch.py
-```
-chmod +x 
-```
-
-A launch file is included for this complex example and is available from [example_nodes.launch.py](https://github.com/billmania/roboquest_core/raw/refs/heads/main/launch/example_nodes.launch.py). Use it in the section [Write a launch file and place it on the robot](https://github.com/billmania/roboquest_ui/wiki/Adding-a-ROS-node-to-Roboquest#write-a-ros-humble-launch-file-and-place-it-on-the-robot). Remember to set the name to **user_nodes.launch.py**.
-
-```
-cd /opt/persist/nodes
-wget -O user_nodes.launch.py https://github.com/billmania/roboquest_core/raw/refs/heads/main/launch/example_nodes.launch.py
-```
 
 ## Updating widget_interface.js
 
