@@ -34,6 +34,17 @@ In the button configuration, between control_hat and run_user_script, insert the
 ```
 ### Value
 
+In the value configuration, before telemetry, insert the following:
+
+```
+        servo_trigger_status: {
+          'actionlib_msgs/msg/GoalStatus': [
+            'status',
+            'goal_id.stamp.sec'
+          ]
+        },
+
+```
 ## Updating ros_interfaces.js
 
 The Roboquest browser GUI is written in Javascript. The file ros_interfaces.js defines how the Javascript code can interact with the Roboquest ROS backend server. To add support for the complex example, N parts of ros_interfaces.js must be updated:
