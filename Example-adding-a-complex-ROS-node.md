@@ -21,7 +21,7 @@ A launch file is included for this complex example and is available from [exampl
 
 ## Updating widget_interface.js
 
-The Roboquest browser GUI uses widgets to configure the specific details of the GUI. The details of how each type of widget can interact with the ROS services and topics, the widget_interface.js file provides those details.
+The Roboquest browser GUI uses widgets to configure the specific details of the GUI. The details of how each type of widget can interact with the ROS services and topics, the /opt/persist/ui/widget_interface.js file provides those details.
 
 Two widgets are updated to work with the complex example: Button and Value.
 
