@@ -49,7 +49,7 @@ In the value configuration, before telemetry, insert the following:
 ```
 ## Updating ros_interfaces.js
 
-The Roboquest browser GUI is written in Javascript. The file ros_interfaces.js defines how the Javascript code can interact with the Roboquest ROS backend server. To add support for the complex example, N parts of ros_interfaces.js must be updated:
+The Roboquest browser GUI is written in Javascript. The file /opt/persist/ui/ros_interfaces.js defines how the Javascript code can interact with the Roboquest ROS backend server. To add support for the complex example, N parts of ros_interfaces.js must be updated:
 
 ### destinationMap
 
