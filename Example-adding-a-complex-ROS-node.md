@@ -41,8 +41,7 @@ In the value configuration, before telemetry, insert the following:
 ```
         servo_trigger_status: {
           'actionlib_msgs/msg/GoalStatus': [
-            'status',
-            'goal_id.stamp.sec'
+            'status'
           ]
         },
 
@@ -70,8 +69,7 @@ Insert the following:
 
 ```
     'actionlib_msgs/msg/GoalStatus': [
-      'status:X',
-      'goal_id.stamp.sec:0'
+      'status:X'
     ],
     'std_srvs/srv/Trigger': [
     ],
