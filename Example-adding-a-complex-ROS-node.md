@@ -69,7 +69,7 @@ Insert the following:
 ```
     'actionlib_msgs/msg/GoalStatus': [
       'status:X',
-      'goal_id.stmp.sec'
+      'goal_id.stamp.sec:0'
     ],
     'std_srvs/srv/Trigger': [
     ],
