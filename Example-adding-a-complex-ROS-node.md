@@ -133,6 +133,10 @@ tail -f /opt/persist/rq_server.log
 ## Changing servo position parameters
 
 ```
+docker exec -it rq_core /bin/bash
+source /opt/ros/humble/setup.bash
+source install/setup.bash
+
 ros2 param dump /example_complex_node
 ros2 param set /example_complex_node servo3 "[1,14]"
 ```
