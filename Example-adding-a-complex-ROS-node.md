@@ -129,3 +129,10 @@ cd /opt/docker/volumes/ros_logs/_data
 ```
 tail -f /opt/persist/rq_server.log
 ```
+
+## Changing servo position parameters
+
+```
+ros2 param dump /example_complex_node
+ros2 param set /example_complex_node servo3 "[1,14]"
+```
