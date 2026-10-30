@@ -87,3 +87,31 @@ Insert the following:
 
 ```
 
+## Restarting Roboquest
+
+On the robot, as the user roboquest, restart the Roboquest application with
+```
+sudo systemctl reboot
+```
+### Log files
+
+There are log files for the three major components of the Roboquest application.
+
+#### updater.py (the orchestrator)
+
+```
+tail -f /opt/updater/updater.log
+```
+
+#### rq_core (the backend) and the example node
+
+```
+cd /opt/docker/volumes/ros_logs/_data
+# find the most recent files which 'python3_*log' and use tail or cat
+```
+
+#### rq_ui (the frontend)
+
+```
+tail -f /opt/persist/rq_server.log
+```
